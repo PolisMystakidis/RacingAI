@@ -1,0 +1,8 @@
+LICENSE
+README.md
+setup.py
+gym_deepracer.egg-info/PKG-INFO
+gym_deepracer.egg-info/SOURCES.txt
+gym_deepracer.egg-info/dependency_links.txt
+gym_deepracer.egg-info/requires.txt
+gym_deepracer.egg-info/top_level.txt
